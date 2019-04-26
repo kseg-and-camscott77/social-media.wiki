@@ -6,13 +6,14 @@
 
 Firstly we used out idea to create user stories so our project could be completed efficiently. 
 
-1. As a user I want a sign-in page so that I feel secure while accessing the webpage.
+1. As a user, I want a sign-in page so that I feel secure while accessing the webpage.
 
-2. As a user I want functioning buttons, one of which being a like button so that switching between photos is easy and I am able to like photos I like.
+2. As a user, I want functioning buttons, one of which being a like and dislike button so that I can express my feelings towards the photos
 
-3. As a user I want a next page button so that I can look at different topics
+3. As a user, I want a next page button so that I can look at different topics
 
-4. As a user I want a comment section so that I can express my opinions on people photos and my own photos.
+4. As a user, I want a comment section so that I can express my opinions on people photos and my own photos.
+
 
 After we created our 4 user stories, we attempted to get Mr. Hoel's code working into our own file. With only one group member this was a definite challenge but it was ultimately completed.
 
