@@ -10,7 +10,7 @@ Firstly we used out idea to create user stories so our project could be complete
 
 2. As a user I want functioning buttons, one of which being a like button so that switching between photos is easy and I am able to like photos I like.
 
-3. As a user I want transitions between photos so that my website looks cooler.
+3. As a user I want a next page button so that I can look at different topics
 
 4. As a user I want a comment section so that I can express my opinions on people photos and my own photos.
 
