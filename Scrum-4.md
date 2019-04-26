@@ -8,7 +8,7 @@ Completed User Stories:
 
 Incomplete User Stories:
 
-1. As a user, I want functioning buttons, one of which being a like button so that I can express my feelings towards the photos
+1. As a user, I want functioning buttons, one of which being a like and dislike button so that I can express my feelings towards the photos
 
 2. As a user, I want a next page button so that I can look at different topics
 
