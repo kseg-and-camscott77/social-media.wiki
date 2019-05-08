@@ -7,3 +7,5 @@ After finishing Sprint 1 and completing our 4 user stories we wanted to improve 
 3) As a social media user, I want multiple pages so that I can choose what type of photos I can look at
 
 4) As a social media user, I want the CSS to be enhanced so that the website is more flashy
+
+5) As a social media user, I want a like button counter rather than a popup
