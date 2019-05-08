@@ -8,4 +8,4 @@ After finishing Sprint 1 and completing our 4 user stories we wanted to improve 
 
 4) As a social media user, I want the CSS to be enhanced so that the website is more flashy
 
-5) As a social media user, I want a like button counter rather than a popup
+5) As a social media user, I want a like button counter rather than a popup so that I can see my likes and dislikes easily
