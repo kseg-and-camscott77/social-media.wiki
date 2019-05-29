@@ -10,3 +10,6 @@ Today is the first day of our second sprint. We began to create some new user st
 
 5. As a social media user, I want a like button counter rather than a popup so that I can see my likes and dislikes easily.
 
+Burndown Chart:
+
+file:///Users/cam.scott/Desktop/Screen%20Shot%202019-05-28%20at%2010.07.16%20PM.png
